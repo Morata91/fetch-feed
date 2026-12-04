@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:52:22.212993+00:00",
+  "generated_at": "2026-12-04T11:19:11.386888+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
@@ -39,24 +39,6 @@
           ]
         },
         {
-          "title": "AWS Ops Agent integrates with Well-Architected optimization",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.</p> \n<p>It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as code recommendations. A guided setup simplifies onboarding across your AWS Organization, and you can refresh assessments on demand or on a schedule.&nbsp;</p> \n<p>Share Well-Architected optimization profiles with the teams who act on findings and provide additional context about your applications and workload priorities to get recommendations tailored to how your applications work and what they need most. Export reports to track the impact of your recommendations and share results with leadership.</p> \n<p>For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html?refid=77f1fbea-4ad5-4c1d-b16e-e5634ca5086e\">supported Regions table</a>. Well-Architected optimization is included at no additional cost with Business+, Enterprise and Unified Operations support plans.</p> \n<p>Get started <a href=\"https://us-east-1.console.aws.amazon.com/wellarchitected/home?region=us-east-1#/\">here</a>.</p>",
-          "categories": [
-            "general:products/aiml,general:products/aws-support,general:products/aws-organizations,general:products/aws-systems-manager"
-          ]
-        },
-        {
-          "title": "AWS Ops Agent  adds constellations for cross-team incident response",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
-          "published": "2026-12-02T08:00:00+00:00",
-          "summary": "<p>AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's Agent Spaces into cross-team incident investigations. Each team configures and manages their own agent's skills, memories, capabilities, and permissions.</p> \n<p>When incidents span multiple teams and applications, response can break down into repeated escalations and lost context at handoffs. Constellations help you avoid this. A lead Agent Space acts as incident commander and autonomously engages member Agent Spaces to investigate the resources they own. Findings are shared in real time, so your teams can work from shared context from the start and get to root cause faster.&nbsp;</p> \n<p>See the latest AWS Ops Agent features on the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\" style=\"background-color: rgb(255,255,255);\">release history</a> page. For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\">supported Regions table</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/management-and-governance"
-          ]
-        },
-        {
           "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
           "published": "2026-12-02T08:00:00+00:00",
@@ -72,6 +54,24 @@
           "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup.</p> \n<p>For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close monitoring gaps. Available in US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, Stockholm), and Asia Pacific (Mumbai, Singapore, Sydney, Tokyo).</p> \n<p>For AI workload operations, AWS Ops Agent uses skills drawn from over 30,000 real-world support cases to troubleshoot and improve your Amazon Bedrock, Amazon Bedrock AgentCore, and Amazon SageMaker deployments. It checks configuration, permissions, token spend, guardrails, and retrieval quality, and can generate an operational readiness report that ranks gaps by impact.</p> \n<p>For FinOps (preview), AWS Ops Agent answers your cost questions, surfaces rightsizing, idle resource, and Savings Plans recommendations, and investigates cost anomalies. You can set it up once for your entire AWS Organization. Available in US East (N. Virginia).</p> \n<p>For architecture, AWS Ops Agent integrates with Well-Architected optimization to assess your infrastructure and IaC templates against AWS best practices and prioritize fixes by business goals, impact, and effort. Available in all commercial Regions.</p> \n<p>To get started, turn on these capabilities in your Agent Space, or download the AI workload operations skills from the <a href=\"https://aws.github.io/tools-for-devops-agent/\">AWS Ops Agent Tools repository.</a> See all the latest AWS Ops Agent features on the&nbsp;<a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\">release history</a>&nbsp;page.</p>",
           "categories": [
             "marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "AWS Ops Agent  adds constellations for cross-team incident response",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+          "published": "2026-12-02T08:00:00+00:00",
+          "summary": "<p>AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's Agent Spaces into cross-team incident investigations. Each team configures and manages their own agent's skills, memories, capabilities, and permissions.</p> \n<p>When incidents span multiple teams and applications, response can break down into repeated escalations and lost context at handoffs. Constellations help you avoid this. A lead Agent Space acts as incident commander and autonomously engages member Agent Spaces to investigate the resources they own. Findings are shared in real time, so your teams can work from shared context from the start and get to root cause faster.&nbsp;</p> \n<p>See the latest AWS Ops Agent features on the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\" style=\"background-color: rgb(255,255,255);\">release history</a> page. For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html\">supported Regions table</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/management-and-governance"
+          ]
+        },
+        {
+          "title": "AWS Ops Agent integrates with Well-Architected optimization",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+          "published": "2026-12-02T08:00:00+00:00",
+          "summary": "<p>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.</p> \n<p>It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as code recommendations. A guided setup simplifies onboarding across your AWS Organization, and you can refresh assessments on demand or on a schedule.&nbsp;</p> \n<p>Share Well-Architected optimization profiles with the teams who act on findings and provide additional context about your applications and workload priorities to get recommendations tailored to how your applications work and what they need most. Export reports to track the impact of your recommendations and share results with leadership.</p> \n<p>For the list of AWS Regions where AWS Ops Agent is available, see the <a href=\"https://docs.aws.amazon.com/devopsagent/latest/userguide/about-aws-devops-agent-supported-regions.html?refid=77f1fbea-4ad5-4c1d-b16e-e5634ca5086e\">supported Regions table</a>. Well-Architected optimization is included at no additional cost with Business+, Enterprise and Unified Operations support plans.</p> \n<p>Get started <a href=\"https://us-east-1.console.aws.amazon.com/wellarchitected/home?region=us-east-1#/\">here</a>.</p>",
+          "categories": [
+            "general:products/aiml,general:products/aws-support,general:products/aws-organizations,general:products/aws-systems-manager"
           ]
         },
         {
@@ -143,6 +143,24 @@
           ]
         },
         {
+          "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "summary": "<p>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access governed by the AWS identities and permissions you already use.&nbsp;</p> \n<p>With Claude Managed Agents, you can automate work such as&nbsp;modernizing legacy systems, managing security incidents, running research experiments, or gathering audit evidence, while keeping the controls you already rely on. Your data is encrypted at rest, and your agents' tools and code run in your own AWS account. You control access to each agent and session with AWS Identity and Access Management (IAM), and you can audit and trace activity with AWS CloudTrail and Amazon CloudWatch.&nbsp;</p> \n<p>Claude Managed Agents for Amazon Bedrock is available in 14 AWS Regions across North America, South America, Europe, and Asia Pacific. There's no additional charge for Claude Managed Agents: you pay only for the Claude models and AWS resources your agents use. Claude Managed Agents is Third-Party Content provided by Anthropic, and your use of it is subject to the same terms that apply to your use of Anthropic models on Amazon Bedrock.&nbsp;</p> \n<p>To get started, go to the Amazon Bedrock console or use the Anthropic SDK. To learn more, including the full list of supported Regions, see the<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html\"> documentation</a>.&nbsp;</p>",
+          "categories": [
+            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+          "published": "2026-12-01T16:00:00+00:00",
+          "summary": "<p>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production.</p> \n<p>&nbsp;<br> AWS Agent Registry gives teams a single view of agent cost and usage across AWS accounts, available in preview for agents on AgentCore Runtime. AgentCore Observability cost visibility (also in preview) shows estimated costs by session, trace, and span, with a breakdown by model inference, compute, memory, gateway, and tools. Builders can also set Amazon CloudWatch alarms for cost thresholds and proactive monitoring.&nbsp;<br> &nbsp;</p> \n<p>Cost visibility in AgentCore Observability is available in US West (Oregon), US East (N. Virginia), and US East (Ohio). Alongside cost visibility, AgentCore Evaluations is also reducing prices for Built-in evaluators by 10x, and custom evaluators by 3x, so teams can evaluate every session without trade-off. Fleet-level cost visibility in AWS Agent Registry is available in preview in the following regions US West (Oregon), US East (N. Virginia), and US East (Ohio).</p> \n<p>&nbsp;<br> To learn more, see the <a href=\"https://docs.aws.amazon.com/agent-registry/\">AWS Agent Registry documentation</a> and <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/\">AgentCore documentation</a>. To learn about pricing, visit <a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\">AgentCore pricing</a>..</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
+          ]
+        },
+        {
           "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
           "published": "2026-12-01T16:00:00+00:00",
@@ -165,24 +183,6 @@
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
           "published": "2026-12-01T16:00:00+00:00",
           "summary": "<p>Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant packaging it yourself and setting up the AWS resources by hand. With the AgentCore CLI, you can create an agent project that runs in a Box from the start, test it locally under the same policy it will use in production, and deploy it to AgentCore&nbsp;runtime in a few commands.</p> \n<p>Agents get layered isolation. Each session runs in its own microVM, and inside it Strands Box checks every file path, command, HTTP request and MCP tool call against your policy, taking into account what the agent has already done. Allowed requests leave through AgentCore&nbsp;gateway, which adds tool credentials from AgentCore&nbsp;identity, so the agent never holds them. For production agents, you can also place the runtime in a VPC with no internet route. Box records every allow and deny decision in Amazon CloudWatch Logs.</p> \n<p>Strands Box on AgentCore runtime is available in the AWS Regions listed in<a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html\"> Supported AWS Regions</a>.&nbsp;To learn more, see the <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html\">AgentCore Runtime documentation</a>&nbsp;and the Strands Box quickstart. For pricing, visit <a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\">AgentCore pricing.</a></p>",
-          "categories": [
-            "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
-          "published": "2026-12-01T16:00:00+00:00",
-          "summary": "<p>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production.</p> \n<p>&nbsp;<br> AWS Agent Registry gives teams a single view of agent cost and usage across AWS accounts, available in preview for agents on AgentCore Runtime. AgentCore Observability cost visibility (also in preview) shows estimated costs by session, trace, and span, with a breakdown by model inference, compute, memory, gateway, and tools. Builders can also set Amazon CloudWatch alarms for cost thresholds and proactive monitoring.&nbsp;<br> &nbsp;</p> \n<p>Cost visibility in AgentCore Observability is available in US West (Oregon), US East (N. Virginia), and US East (Ohio). Alongside cost visibility, AgentCore Evaluations is also reducing prices for Built-in evaluators by 10x, and custom evaluators by 3x, so teams can evaluate every session without trade-off. Fleet-level cost visibility in AWS Agent Registry is available in preview in the following regions US West (Oregon), US East (N. Virginia), and US East (Ohio).</p> \n<p>&nbsp;<br> To learn more, see the <a href=\"https://docs.aws.amazon.com/agent-registry/\">AWS Agent Registry documentation</a> and <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/\">AgentCore documentation</a>. To learn about pricing, visit <a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\">AgentCore pricing</a>..</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
-          ]
-        },
-        {
-          "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-          "published": "2026-12-01T16:00:00+00:00",
-          "summary": "<p>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access governed by the AWS identities and permissions you already use.&nbsp;</p> \n<p>With Claude Managed Agents, you can automate work such as&nbsp;modernizing legacy systems, managing security incidents, running research experiments, or gathering audit evidence, while keeping the controls you already rely on. Your data is encrypted at rest, and your agents' tools and code run in your own AWS account. You control access to each agent and session with AWS Identity and Access Management (IAM), and you can audit and trace activity with AWS CloudTrail and Amazon CloudWatch.&nbsp;</p> \n<p>Claude Managed Agents for Amazon Bedrock is available in 14 AWS Regions across North America, South America, Europe, and Asia Pacific. There's no additional charge for Claude Managed Agents: you pay only for the Claude models and AWS resources your agents use. Claude Managed Agents is Third-Party Content provided by Anthropic, and your use of it is subject to the same terms that apply to your use of Anthropic models on Amazon Bedrock.&nbsp;</p> \n<p>To get started, go to the Amazon Bedrock console or use the Anthropic SDK. To learn more, including the full list of supported Regions, see the<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html\"> documentation</a>.&nbsp;</p>",
           "categories": [
             "general:products/amazon-bedrock,marketing:marchitecture/artificial-intelligence"
           ]
@@ -278,6 +278,15 @@
           ]
         },
         {
+          "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
+          "published": "2026-12-01T08:00:00+00:00",
+          "summary": "<p>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and which can wait.</p>\n<p>Continuum delivers security where code is written, inside Codex. Developers with AWS Continuum access can bring a finding and the evidence behind it into Codex through Daybreak. Continuum uses evidence from your AWS environment, including network paths and access policies, to confirm real exposure and prioritize vulnerabilities by business impact. Teams stop chasing noise and focus on the issues that count. When Continuum proposes a patch, Codex can adapt it to the affected code, build the code, and run existing tests to confirm the patch closes the vulnerability and preserves expected behavior before merge.</p>\n<p>For the AWS Regions where AWS Continuum is available, see the <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\">AWS Region table</a>. To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\" target=\"_blank\">AWS Continuum product page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/developer-tools,marketing:marchitecture/security-identity-and-compliance,https://staging.prod.website.marketing.aws.dev/continuum/"
+          ]
+        },
+        {
           "title": "AWS Greenlight (Preview)",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
           "published": "2026-12-01T08:00:00+00:00",
@@ -318,15 +327,6 @@
           "summary": "<p>Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools.</p> \n<p>With the Continuum web app, you can ask security questions in natural language, review findings in the context of your environment, and explore recommended fixes. It combines findings from Continuum for code vulnerabilities, penetration testing, software supply chain, agents, and threats, along with findings from AWS Security Hub. Each finding comes with the evidence behind it, so your team understands why a risk matters and can act on it within the guardrails you define.</p> \n<p>You can access the Continuum web app through a dedicated URL and sign in with your single sign-on credentials. It is available in gated preview in the US East (N. Virginia), US West (Oregon), Europe (Frankfurt), and Europe (Ireland) AWS Regions. To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\">AWS Continuum product page</a>. To request access, visit the <a href=\"https://pages.awscloud.com/continuum-Preview.html\">AWS Continuum preview page</a>.</p>",
           "categories": [
             "general:products/aws-security-hub,marketing:marchitecture/security-identity-and-compliance,https://staging.prod.website.marketing.aws.dev/continuum/"
-          ]
-        },
-        {
-          "title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
-          "published": "2026-12-01T08:00:00+00:00",
-          "summary": "<p>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and which can wait.</p>\n<p>Continuum delivers security where code is written, inside Codex. Developers with AWS Continuum access can bring a finding and the evidence behind it into Codex through Daybreak. Continuum uses evidence from your AWS environment, including network paths and access policies, to confirm real exposure and prioritize vulnerabilities by business impact. Teams stop chasing noise and focus on the issues that count. When Continuum proposes a patch, Codex can adapt it to the affected code, build the code, and run existing tests to confirm the patch closes the vulnerability and preserves expected behavior before merge.</p>\n<p>For the AWS Regions where AWS Continuum is available, see the <a href=\"https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/\" target=\"_blank\">AWS Region table</a>. To learn more, visit the <a href=\"https://aws.amazon.com/continuum/\" target=\"_blank\">AWS Continuum product page</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/developer-tools,marketing:marchitecture/security-identity-and-compliance,https://staging.prod.website.marketing.aws.dev/continuum/"
           ]
         },
         {
@@ -448,6 +448,31 @@
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
         {
+          "title": "AWS がデベロッパーのためにアイデアからアプリケーションまでの新しい道筋を構築",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-builds-new-paths-from-idea-to-app-for-developers/",
+          "published": "2026-12-04T06:24:34+00:00",
+          "summary": "Amazon.com の運営を開始した初期の頃、チームは、インフラストラクチャのプロビジョニングと管理がいかに […]",
+          "categories": [
+            "Artificial Intelligence",
+            "AWS Amplify",
+            "AWS Lambda",
+            "AWS re:Invent",
+            "Kiro",
+            "Strands Agents"
+          ]
+        },
+        {
+          "title": "AWS DevOps Agent から AWS Ops Agent への進化",
+          "link": "https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/",
+          "published": "2026-12-04T04:41:31+00:00",
+          "summary": "AI によってソフトウェアのデリバリーが加速し、アプリケーションが複雑になるなか、運用チームにはアプリケーションの信頼性を損なわずに変化についていくことが求められます。AWS DevOps Agent は、エージェント主導の運用のコマンドセンターとなる AWS Ops Agent へと進化しました。本ブログでは、ネットワーク・FinOps・AI ワークロード運用の専門機能と Well-Architected optimization との連携、コード変更のリスク分析やチームをまたいだインシデント対応、メモリの追加・変更や過去の調査のリプレイといった新機能を紹介します。",
+          "categories": [
+            "Announcements",
+            "AWS re:Invent",
+            "Management Tools"
+          ]
+        },
+        {
           "title": "ポスト量子暗号 (PQC) の導入を加速",
           "link": "https://aws.amazon.com/jp/blogs/news/accelerating-the-adoption-of-post-quantum-cryptography/",
           "published": "2026-12-03T10:18:53+00:00",
@@ -548,33 +573,6 @@
           "summary": "企業の営業活動は、顧客との対話を通じて価値を生み出す創造的な仕事です。しかし現場の営業担当者に「一日で最も時間 […]",
           "categories": [
             "General"
-          ]
-        },
-        {
-          "title": "【開催予告】JAPAN BUILD TOKYO 2026 出展のお知らせ",
-          "link": "https://aws.amazon.com/jp/blogs/news/japan-build-tokyo-2026-cre-booth-and-sessions/",
-          "published": "2026-12-01T23:51:25+00:00",
-          "summary": "2026 年 12 月 2 日（水）〜4 日（金）に東京ビッグサイトで開催される JAPAN BUILD TOKYO 2026 の「建設 DX 展」（南展示棟 4 階、小間番号 50-24）に出展します。設計、確認申請、現場、竣工後の場面ごとに、建設の仕事の困りごとをクラウドと生成 AI で解決するデモと、設計と施工の記録をつなぐデータ基盤を展示します。",
-          "categories": [
-            "Events",
-            "General",
-            "Construction",
-            "Real-Estate"
-          ]
-        },
-        {
-          "title": "AWS Greenlight: 最も複雑な業務も AI エージェントに安心して任せられる自動推論サービス",
-          "link": "https://aws.amazon.com/jp/blogs/news/aws-greenlight-automated-reasoning-ai-agents/",
-          "published": "2026-12-01T23:10:26+00:00",
-          "summary": "AWS Greenlight は、自動推論を使用して AI エージェントの逸脱した動作や予測不能な動作を制御し、エージェントが定められた範囲内にとどまることを数学的に証明するサービスです。現在、プレビュー版として提供されています。本記事では、自然言語で定義したルールを決定論的なルールに変換し、エージェントのハーネスの外側にある強制適用エンジンにデプロイして違反するアクションをブロックする仕組みを解説します。また、Delta Air Lines や LoanLogics などの企業による活用計画を紹介します。",
-          "categories": [
-            "Announcements",
-            "Security, Identity, & Compliance",
-            "Artificial Intelligence",
-            "automated reasoning",
-            "Innovation",
-            "re:invent",
-            "Security Blog"
           ]
         }
       ]
