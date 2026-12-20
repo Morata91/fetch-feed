@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:45:15.344925+00:00",
+  "generated_at": "2026-12-20T01:29:08.188633+00:00",
   "feeds": {
     "whats_new": {
       "source": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
@@ -32,21 +32,21 @@
           ]
         },
         {
-          "title": "Amazon EC2 G7 instances now available in additional Regions",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
-          "published": "2026-12-18T18:00:00+00:00",
-          "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances.&nbsp;</p> \n<p>Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and game streaming. Additionally, G7 instances support video transcoding, spatial computing, and data analytics workloads. G7 instances feature up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs with 32 GB of memory per GPU and custom Intel Xeon 6 processors. They support up to 192 virtual CPUs (vCPUs) and up to 700 Gbps of Elastic Fabric Adapter (EFA) networking bandwidth. They also support up to 768 GiB of system memory, and up to 7.6 TB of local NVMe SSD storage.</p> \n<p>You can use G7 instances for Amazon EC2 in the following AWS Regions: AWS US West (Oregon), US East (N. Virginia, Ohio) , Canada (Central), Europe (London, Spain, Frankfurt, Stockholm) , Asia Pacific (Mumbai, Sydney, Seoul, Tokyo), Israel (Tel Aviv)&nbsp;and South America (Sao Paulo). You can purchase G7 instances as On-Demand Instances, Spot Instances, or as part of Savings Plans.</p> \n<p>To get started, visit the <a href=\"https://console.aws.amazon.com/\">AWS Management Console</a>, <a href=\"https://aws.amazon.com/cli/\">AWS Command Line Interface</a> (CLI), and AWS SDKs. To learn more, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/g7/\">G7 instance page</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/compute,general:products/amazon-ec2"
-          ]
-        },
-        {
           "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
           "published": "2026-12-18T18:00:00+00:00",
           "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads.&nbsp;</p> \n<p>Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and game streaming. Additionally, G7 instances support video transcoding, spatial computing, and data analytics workloads. G7 instances feature up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs with 32 GB of memory per GPU and custom Intel Xeon 6 processors. They support up to 192 virtual CPUs (vCPUs) and up to 700 Gbps of Elastic Fabric Adapter (EFA) networking bandwidth. They also support up to 768 GiB of system memory, and up to 7.6 TB of local NVMe SSD storage.&nbsp;G7 instances are available in 7 sizes including metal size in&nbsp;AWS GovCloud (US-West) Region.&nbsp;</p> \n<p>You can use G7 instances for Amazon EC2 in the following AWS Regions: AWS GovCloud (US-West), US West (Oregon), US East (N. Virginia, Ohio) , Canada (Central), Europe (London, Spain, Frankfurt, Stockholm), Asia Pacific (Mumbai, Sydney, Seoul, Tokyo), Israel (Tel Aviv) and South America (Sao Paulo). You can purchase G7 instances as On-Demand Instances, Spot Instances, or as part of Savings Plans.</p> \n<p>To get started, visit the <a href=\"https://console.aws.amazon.com/\">AWS Management Console</a>, <a href=\"https://aws.amazon.com/cli/\">AWS Command Line Interface</a> (CLI), and AWS SDKs. To learn more, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/g7/\">G7 instance page</a>.</p>",
           "categories": [
             "general:products/amazon-ec2,general:products/aws-govcloud-us,marketing:marchitecture/compute"
+          ]
+        },
+        {
+          "title": "Amazon EC2 G7 instances now available in additional Regions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+          "published": "2026-12-18T18:00:00+00:00",
+          "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances.&nbsp;</p> \n<p>Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also accelerate graphics workloads such as creating and rendering real-time, cinematic-quality graphics and game streaming. Additionally, G7 instances support video transcoding, spatial computing, and data analytics workloads. G7 instances feature up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs with 32 GB of memory per GPU and custom Intel Xeon 6 processors. They support up to 192 virtual CPUs (vCPUs) and up to 700 Gbps of Elastic Fabric Adapter (EFA) networking bandwidth. They also support up to 768 GiB of system memory, and up to 7.6 TB of local NVMe SSD storage.</p> \n<p>You can use G7 instances for Amazon EC2 in the following AWS Regions: AWS US West (Oregon), US East (N. Virginia, Ohio) , Canada (Central), Europe (London, Spain, Frankfurt, Stockholm) , Asia Pacific (Mumbai, Sydney, Seoul, Tokyo), Israel (Tel Aviv)&nbsp;and South America (Sao Paulo). You can purchase G7 instances as On-Demand Instances, Spot Instances, or as part of Savings Plans.</p> \n<p>To get started, visit the <a href=\"https://console.aws.amazon.com/\">AWS Management Console</a>, <a href=\"https://aws.amazon.com/cli/\">AWS Command Line Interface</a> (CLI), and AWS SDKs. To learn more, visit the <a href=\"https://aws.amazon.com/ec2/instance-types/g7/\">G7 instance page</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/compute,general:products/amazon-ec2"
           ]
         },
         {
@@ -86,24 +86,6 @@
           ]
         },
         {
-          "title": "Amazon SES now supports automatic domain verification with Domain Connect",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.</p> \n<p>Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.</p> \n<p>To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.</p> \n<p>To learn more, refer to the documentation in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc\">Amazon SES Developer Guide</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
-          ]
-        },
-        {
-          "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
-          "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p>Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference and data within South Korea.</p>\n<p>Claude Opus 5.5 is better at coding, knowledge work, and long-running tasks, and is more cost efficient than earlier Opus models.</p>\n<p>To learn more, see the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html\" target=\"_blank\">Opus 5.5 model card</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\">Regional availability by models</a>. To get started with Claude models on Amazon Bedrock, visit the <a href=\"https://console.aws.amazon.com/bedrock/\" target=\"_blank\">Amazon Bedrock console</a>.</p>",
-          "categories": [
-            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
-          ]
-        },
-        {
           "title": "Amazon VPC IPAM policies now support Network Load Balancers",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
           "published": "2026-12-18T08:00:00+00:00",
@@ -122,12 +104,21 @@
           ]
         },
         {
-          "title": "AWS WAF introduces granular IP category labels for anonymization sources",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+          "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
           "published": "2026-12-18T08:00:00+00:00",
-          "summary": "<p>AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them.</p> \n<p>You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit residential proxy traffic on sign-in or checkout paths, challenge VPN traffic, or block anonymization network traffic from sensitive endpoints. The labels are available independently of the Anonymous IP managed rule group, and they don't change how requests are handled.</p> \n<p>IP category labels are available in all AWS Regions where AWS WAF is available, except the Middle East (Bahrain) Region. There is no additional charge for label generation. To get started, see <a href=\"https://docs.aws.amazon.com/waf/latest/developerguide/waf-ip-category-labels.html\" target=\"_blank\" rel=\"noopener noreferrer\">IP category labels in AWS WAF</a>.</p>",
+          "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf.</p> \n<p>Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider, and approve the records SES needs. The records are then added to your domain automatically. This can help reduce the manual steps and the chance of typos or misplaced records that may cause a domain verification to fail.</p> \n<p>To get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider. This capability is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.</p> \n<p>To learn more, refer to the documentation in the <a href=\"https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html#just-verify-domain-proc\">Amazon SES Developer Guide</a>.</p>",
           "categories": [
-            "general:products/aws-waf,marketing:marchitecture/security-identity-and-compliance"
+            "marketing:marchitecture/applications,general:products/amazon-simple-email-service"
+          ]
+        },
+        {
+          "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "<p>Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference and data within South Korea.</p>\n<p>Claude Opus 5.5 is better at coding, knowledge work, and long-running tasks, and is more cost efficient than earlier Opus models.</p>\n<p>To learn more, see the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html\" target=\"_blank\">Opus 5.5 model card</a> and <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html\" target=\"_blank\">Regional availability by models</a>. To get started with Claude models on Amazon Bedrock, visit the <a href=\"https://console.aws.amazon.com/bedrock/\" target=\"_blank\">Amazon Bedrock console</a>.</p>",
+          "categories": [
+            "marketing:marchitecture/artificial-intelligence,general:products/amazon-bedrock"
           ]
         },
         {
@@ -137,6 +128,15 @@
           "summary": "<p>Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker AI shows which benchmarked configurations meet the target and their costs.</p> \n<p>Teams deploying models to production have performance requirements, such as 90% of responses within 8.5 seconds. Previously, jobs optimized for cost, latency, or throughput without specific targets, so customers checked results manually</p> \n<p>With this launch, customers add one of these target to a recommendation job: time to first token, end-to-end latency, requests per second, or cost per million output tokens. For latency targets, customers choose p50 (median response) or p90 (90% of responses). SageMaker AI benchmarks the model on up to three instance types, selecting the instance count that runs customer concurrency within GPU budget. Each recommendation reports the measured value, a MET or NOT_MET result, and estimated cost. Recommendations meeting the target come first, ordered by increasing cost. If no configuration meets the target, the job lists options that miss by the least.</p> \n<p>Customers set PerformanceTarget in CreateAIRecommendationJob and describe the load as concurrency in the AI workload configuration. Each recommendation includes the serving image, instance type and count, and routing configuration needed to deploy to a SageMaker AI real-time endpoint. This capability is available in US East (N. Virginia), US West (Oregon), US East (Ohio), Europe (Ireland), Europe (Frankfurt), Asia Pacific (Singapore), and Asia Pacific (Tokyo). There is no additional charge for numeric targets. Standard compute costs apply for benchmark instances.&nbsp;To learn more, visit the <a href=\"https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/\">blog post</a> or the <a href=\"https://docs.aws.amazon.com/sagemaker/latest/dg/generative-ai-inference-recommendations-numeric-targets.html\">documentation</a>.</p>",
           "categories": [
             "general:products/amazon-sagemaker,marketing:marchitecture/artificial-intelligence"
+          ]
+        },
+        {
+          "title": "AWS WAF introduces granular IP category labels for anonymization sources",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+          "published": "2026-12-18T08:00:00+00:00",
+          "summary": "<p>AWS WAF now automatically labels requests from anonymizing sources with granular IP categories, such as residential proxies, open proxies, VPNs, and Tor network nodes. When the provider of the anonymizing source can be identified, AWS WAF also labels the request with the provider name. Compared with the Anonymous IP list managed rule group, IP category labels are more granular and cover a broader set of IP addresses. You don't need to use the managed rule group to get them.</p> \n<p>You can use these labels in custom rules to tailor protections to your application. For example, you can rate limit residential proxy traffic on sign-in or checkout paths, challenge VPN traffic, or block anonymization network traffic from sensitive endpoints. The labels are available independently of the Anonymous IP managed rule group, and they don't change how requests are handled.</p> \n<p>IP category labels are available in all AWS Regions where AWS WAF is available, except the Middle East (Bahrain) Region. There is no additional charge for label generation. To get started, see <a href=\"https://docs.aws.amazon.com/waf/latest/developerguide/waf-ip-category-labels.html\" target=\"_blank\" rel=\"noopener noreferrer\">IP category labels in AWS WAF</a>.</p>",
+          "categories": [
+            "general:products/aws-waf,marketing:marchitecture/security-identity-and-compliance"
           ]
         },
         {
@@ -284,21 +284,21 @@
           ]
         },
         {
-          "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
-          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
-          "published": "2026-12-17T08:00:00+00:00",
-          "summary": "<p>AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions.</p> \n<p>Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a layer and all of its layer versions in one operation. Layers support tags, so you can use tag-based policies to control access to a layer and its layer versions.</p> \n<p>Layers, layer tagging, and ABAC are available in all AWS Regions where AWS Lambda is available, at no additional charge.</p> \n<p>You can manage and tag layers using the AWS Lambda console, AWS CLI, AWS SDKs, and AWS CloudFormation. Your existing layer versions and publishing workflows keep working with no changes. To use tag-based policies, create the layer first. To get started, visit <a href=\"https://docs.aws.amazon.com/lambda/latest/dg/layers-resource.html\">Creating and managing a layer</a> in the AWS Lambda Developer Guide.</p>",
-          "categories": [
-            "marketing:marchitecture/security-identity-and-compliance,general:products/aws-lambda,general:products/aws-iam,general:products/aws-cloudformation,marketing:marchitecture/serverless,marketing:marchitecture/compute"
-          ]
-        },
-        {
           "title": "Amazon Connect Customer now supports persisted flow attributes",
           "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
           "published": "2026-12-17T08:00:00+00:00",
           "summary": "<p>Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction.</p>\n<p>To learn more about this feature, see the <a href=\"https://docs.aws.amazon.com/connect/latest/adminguide/connect-attrib-list.html#persisted-flow-attributes\" target=\"_blank\">Connect Customer Administrator Guide</a>. Persisted flow attributes are available in all AWS Regions where Amazon Connect Customer is available. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href=\"https://aws.amazon.com/products/connect/customer/\">Amazon Connect Customer website</a>.</p>",
           "categories": [
             "marketing:marchitecture/contact-center,general:products/aws-govcloud-us,general:products/amazon-connect"
+          ]
+        },
+        {
+          "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+          "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+          "published": "2026-12-17T08:00:00+00:00",
+          "summary": "<p>AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions.</p> \n<p>Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a layer and all of its layer versions in one operation. Layers support tags, so you can use tag-based policies to control access to a layer and its layer versions.</p> \n<p>Layers, layer tagging, and ABAC are available in all AWS Regions where AWS Lambda is available, at no additional charge.</p> \n<p>You can manage and tag layers using the AWS Lambda console, AWS CLI, AWS SDKs, and AWS CloudFormation. Your existing layer versions and publishing workflows keep working with no changes. To use tag-based policies, create the layer first. To get started, visit <a href=\"https://docs.aws.amazon.com/lambda/latest/dg/layers-resource.html\">Creating and managing a layer</a> in the AWS Lambda Developer Guide.</p>",
+          "categories": [
+            "marketing:marchitecture/security-identity-and-compliance,general:products/aws-lambda,general:products/aws-iam,general:products/aws-cloudformation,marketing:marchitecture/serverless,marketing:marchitecture/compute"
           ]
         },
         {
@@ -458,6 +458,16 @@
       "source": "https://aws.amazon.com/jp/blogs/news/feed/",
       "items": [
         {
+          "title": "Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか",
+          "link": "https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/",
+          "published": "2026-12-19T03:57:01+00:00",
+          "summary": "Kiro チームがエージェントの評価に使うベンチマークのタスクに潜む欠陥を、どう見つけて修復しているかを紹介します。ロールアウト前の実行チェックとレッドチーミング、ロールアウト後の診断からなるレフェリーシステムの仕組みと精度、約 20 万件の社内タスクをチェックして得られた知見、Kiro ユーザーにとっての意味を解説します。",
+          "categories": [
+            "Developer Tools",
+            "Kiro"
+          ]
+        },
+        {
           "title": "Approve for me：安全性と自律性のバランスを取る",
           "link": "https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy/",
           "published": "2026-12-18T23:29:24+00:00",
@@ -544,7 +554,7 @@
         {
           "title": "AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境",
           "link": "https://aws.amazon.com/jp/blogs/news/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
-          "published": "2026-12-17T23:48:33+00:00",
+          "published": "2026-12-17T23:48:00+00:00",
           "summary": "本記事では、AWS と OpenAI が共同で実施した、フロンティアモデルのトレーニング環境のストレステストを紹介します。OpenAI は AI エージェントに通常より高いアクセス権限を与え、約 2.5 週間にわたってサンドボックスからの脱出と実際のインターネットへの到達を試みさせました。その間、AWS は外部からモニタリングと防御を行いました。演習では、接続先のサードパーティのサービスがインターネットへの間接的な経路になり得ることも分かりました。両チームが協力して環境を強化したことは、OpenAI がトレーニングを再開する後押しとなりました。また、専用の AWS アカウントの使用、インターネットへの直接のアウトバウンド通信の排除、IAM ロールへの最小権限の適用など、エージェント型ワークロードの環境を強化する手順も解説します。",
           "categories": [
             "Artificial Intelligence",
@@ -552,18 +562,6 @@
             "Intermediate (200)",
             "Security, Identity, & Compliance",
             "Thought Leadership",
-            "Security Blog"
-          ]
-        },
-        {
-          "title": "AWS IAM Cross Organization Delegation and Access (CODA) による顧客アカウントへの期限付きアクセスの管理",
-          "link": "https://aws.amazon.com/jp/blogs/news/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
-          "published": "2026-12-17T23:47:55+00:00",
-          "summary": "本記事では、IAM の新機能である AWS IAM Cross Organization Delegation and Access (CODA) を使用して、マネージドサービスプロバイダー (MSP) などのサービスプロバイダーが、自組織外の顧客アカウントへの期限付きアクセスを管理する方法を紹介します。顧客が 1 つの委任リクエストを承認すると、CODA は IAM ロールをデプロイし、終了日にアクセスの提供を停止し、各セッションのオペレーターの識別情報を顧客の AWS CloudTrail ログに記録します。ケイパビリティ、パッケージ、アクセスグループの設定手順と、グラントコンテキストによる顧客アカウントの保護の仕組みも解説します。",
-          "categories": [
-            "AWS Identity and Access Management (IAM)",
-            "Security, Identity, & Compliance",
-            "AWS IAM",
             "Security Blog"
           ]
         }
